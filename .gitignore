@@ -1,1 +1,22 @@
+# Secrets and credentials
+.env
+*.pem
+*.key
+*.pub
+credentials
+config
+.aws/
 
+# Terraform (for later, if you add it)
+.terraform/
+*.tfstate
+*.tfstate.*
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Scratch work
+notes-private/
